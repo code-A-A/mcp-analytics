@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-sql-analytics"
+version = "0.1.0"
+description = "MCP Server для SQL-аналитики с Claude Desktop"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+mcp-sql-analytics = "src.server:main"
+

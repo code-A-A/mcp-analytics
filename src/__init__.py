@@ -1,0 +1,2 @@
+# MCP SQL Analytics Server
+
